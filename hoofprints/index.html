@@ -33,6 +33,17 @@
 .media-grid figcaption{font-size:16px;line-height:1.35;margin-top:15px}
 @media(max-width:600px){.hero h1{font-size:clamp(55px,13vw,76px)}.media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.ivory .media-grid figure:last-child{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}.media-grid figcaption{font-size:14px}.hero .status{font-size:21px}.section .split,.theme-section .split{gap:26px}.section h2{margin-bottom:16px}}
 
+/* Centred introduction and individual theme descriptions. */
+.hero-grid{display:block}
+.hero-grid > div{max-width:800px;margin:0 auto}
+.theme-section figcaption{max-width:260px}
+.theme-section figcaption strong{display:block;font-size:21px;color:var(--heading);margin-bottom:7px}
+.theme-section figcaption span{display:block;font-weight:400;line-height:1.55;color:var(--cream)}
+@media(max-width:600px){.theme-section figcaption strong{font-size:18px}.theme-section figcaption span{font-size:14px}}
+/* Balance centred marketing copy and avoid orphaned final words. */
+.hero-grid p,.section .split > div:first-child p,.theme-section figcaption span,.launch-wrap p{text-wrap:pretty;text-wrap:balance}
+.hero-grid h1,.section h2,.launch-wrap h2,.launch-wrap h3,.media-grid figcaption{text-wrap:balance}
+.keep-phrase{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -47,24 +58,19 @@
 <p>From riding adventures, lessons and competitions to horse care, seasonal checklists, birthdays, Gotcha Days and personal goals. Everything that's special to you has a place in Hoofprints.</p>
 <a class="cta" href="#hoofprints-launch">Let me know when it launches</a>
 </div>
-<figure class="video-box">
-<!-- Existing website demonstration, retained until the new promotional video is ready. -->
-<video controls playsinline muted preload="metadata" aria-label="Hoofprints journal demonstration"><source src="/hoofprints-website-faded-final%20(1).mp4" type="video/mp4">Your browser does not support video playback.</video>
-<figcaption>A little look inside Hoofprints</figcaption>
-</figure>
 </div></section>
 <section class="ivory section"><div class="wrap split">
-<div><h2>Because… horses!</h2><p>Discover over 200 illustrated articles exploring legendary horses, fascinating facts, breeds, horse behaviour, equestrian sports and so much more. Read them yourself or listen using the read aloud feature.</p></div>
+<div><h2>Because… horses!</h2><p>Discover over 200 illustrated articles exploring legendary horses, fascinating facts, breeds, horse behaviour, equestrian sports and so much more. Read them yourself or listen using the <span class="keep-phrase">read aloud feature.</span></p></div>
 <div class="media-grid">
 <figure><a class="phone-frame" href="assets/because-horses.webp" target="_blank" rel="noopener" aria-label="View full screenshot: Classic theme, Because… horses! article categories"><span class="phone-screen"><img src="assets/because-horses.webp" alt="Classic theme, Because… horses! article categories" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption>Discover the horse world</figcaption></figure>
 <figure><a class="phone-frame" href="assets/equine-legends.webp" target="_blank" rel="noopener" aria-label="View full screenshot: Pony Chaos theme, Equine Legends article list"><span class="phone-screen"><img src="assets/equine-legends.webp" alt="Pony Chaos theme, Equine Legends article list" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption>Meet the legends</figcaption></figure>
 <figure><a class="phone-frame" href="assets/snowman-read-aloud.webp" target="_blank" rel="noopener" aria-label="View full screenshot: Classic theme, Snowman article with Read aloud button"><span class="phone-screen"><img src="assets/snowman-read-aloud.webp" alt="Classic theme, Snowman article with Read aloud button" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption>Read or listen</figcaption></figure>
 </div></div></section>
 <section class="section theme-section"><div class="wrap split">
-<div><h2>Your journal. Your style.</h2><p>Choose the playful personality of Pony Chaos or the timeless feel of Classic, and switch between them whenever you like.</p><p>Same memories, whole new look!</p></div>
+<div><h2>Your journal. Your style.</h2><p>Choose your favourite theme and switch between them whenever you like.</p><p>Same memories, whole new look!</p></div>
 <div class="media-grid">
-<figure><a class="phone-frame" href="assets/pony-chaos-tack-room.webp" target="_blank" rel="noopener" aria-label="View full screenshot: My Tack Room in the Pony Chaos theme"><span class="phone-screen"><img src="assets/pony-chaos-tack-room.webp" alt="My Tack Room in the Pony Chaos theme" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption>Pony Chaos</figcaption></figure>
-<figure><a class="phone-frame" href="assets/classic-tack-room.webp" target="_blank" rel="noopener" aria-label="View full screenshot: My Tack Room in the Classic theme"><span class="phone-screen"><img src="assets/classic-tack-room.webp" alt="My Tack Room in the Classic theme" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption>Classic</figcaption></figure>
+<figure><a class="phone-frame" href="assets/pony-chaos-tack-room.webp" target="_blank" rel="noopener" aria-label="View full screenshot: My Tack Room in the Pony Chaos theme"><span class="phone-screen"><img src="assets/pony-chaos-tack-room.webp" alt="My Tack Room in the Pony Chaos theme" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption><strong>Pony Chaos</strong><span>Embrace the not so glamorous side of horse life, muddy boots, pony antics and all!</span></figcaption></figure>
+<figure><a class="phone-frame" href="assets/classic-tack-room.webp" target="_blank" rel="noopener" aria-label="View full screenshot: My Tack Room in the Classic theme"><span class="phone-screen"><img src="assets/classic-tack-room.webp" alt="My Tack Room in the Classic theme" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption><strong>Classic</strong><span>Embrace the timeless beauty of all things equestrian.</span></figcaption></figure>
 </div></div></section>
 <div class="launch-wrap"><section id="hoofprints-launch" style="
     background: #F5F0E6;
@@ -154,4 +160,5 @@
 
 </body>
 </html>
+
 
