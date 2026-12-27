@@ -15,6 +15,24 @@
 @media(max-width:900px){.wrap,.footer-inner{width:min(680px,calc(100% - 52px))}.hero-grid,.split,.theme-section .split{grid-template-columns:1fr;gap:36px}.hero{padding:36px 0 60px}.section{padding:58px 0}.video-box{max-width:510px;margin:auto}.video-box video{max-height:460px}.media-grid{max-width:560px;margin:auto}}
 @media(max-width:600px){body{font-size:17px}.wrap,.footer-inner{width:calc(100% - 42px)}.topbar{flex-wrap:wrap;gap:15px;padding:18px 0}.brand img{width:176px}.topbar nav{gap:14px}.topbar nav a{font-size:13px}.topbar nav a[aria-current]{padding:7px 12px}.hero h1{font-size:clamp(55px,13vw,76px)}.hero-grid{gap:30px}.status{font-size:11px}.section h2{font-size:40px}.media-grid{gap:12px}.image-placeholder{min-height:150px;font-size:12px}.image-placeholder.phone{min-height:0}.footer-inner{display:block;padding:37px 0 40px}.footer-mark{max-width:235px}.foot-right{text-align:left;margin-top:30px}.footer-links{justify-content:flex-start;gap:10px 18px}.footer a{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Real Android screenshots, displayed in identical phone frames. */
+.hero-grid > div,.section .split > div:first-child{text-align:center}
+.status{font-size:clamp(19px,2.6vw,26px);letter-spacing:.095em;padding:10px 0;margin-bottom:22px}
+.hero h1{font-size:clamp(55px,7.5vw,100px)}
+.section .split{grid-template-columns:1fr;gap:34px}
+.section .split > div:first-child{max-width:780px;margin:0 auto}
+.media-grid{width:min(100%,850px);max-width:none;margin:auto;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,3vw,34px)}
+.theme-section .split{grid-template-columns:1fr;gap:34px}
+.theme-section .media-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:590px}
+.media-grid figure{min-width:0;display:flex;flex-direction:column;align-items:center}
+.phone-frame{width:100%;max-width:256px;padding:clamp(5px,1vw,10px);border-radius:clamp(17px,3vw,36px);background:#18202d;border:1px solid #59616b;box-shadow:0 12px 26px #10192730,inset 0 0 0 1px #9ea5ac38;display:block;position:relative}
+.phone-screen{display:block;aspect-ratio:720/1468;overflow:hidden;border-radius:clamp(12px,2.5vw,27px);background:#f8f4e9}
+.phone-screen img{display:block;width:100%;height:auto;max-width:none;transform:translateY(-3.25%)}
+.phone-frame:hover{outline:2px solid #b68f54;outline-offset:3px}
+.media-grid figcaption{font-size:16px;line-height:1.35;margin-top:15px}
+@media(max-width:600px){.hero h1{font-size:clamp(55px,13vw,76px)}.media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.ivory .media-grid figure:last-child{grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}.media-grid figcaption{font-size:14px}.hero .status{font-size:21px}.section .split,.theme-section .split{gap:26px}.section h2{margin-bottom:16px}}
+
 </style>
 </head>
 <body>
@@ -38,15 +56,15 @@
 <section class="ivory section"><div class="wrap split">
 <div><h2>Because… horses!</h2><p>Discover over 200 illustrated articles exploring legendary horses, fascinating facts, breeds, horse behaviour, equestrian sports and so much more. Read them yourself or listen using the read aloud feature.</p></div>
 <div class="media-grid">
-<!-- Replace each placeholder div with an approved screenshot img, keeping the figure/caption. -->
-<figure><div class="image-placeholder phone">Because… horses!<br>Screenshot to come</div><figcaption>Discover the horse world</figcaption></figure>
-<figure><div class="image-placeholder phone">Article and read aloud<br>Screenshot to come</div><figcaption>Explore an article</figcaption></figure>
+<figure><a class="phone-frame" href="assets/because-horses.webp" target="_blank" rel="noopener" aria-label="View full screenshot: Classic theme, Because… horses! article categories"><span class="phone-screen"><img src="assets/because-horses.webp" alt="Classic theme, Because… horses! article categories" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption>Discover the horse world</figcaption></figure>
+<figure><a class="phone-frame" href="assets/equine-legends.webp" target="_blank" rel="noopener" aria-label="View full screenshot: Pony Chaos theme, Equine Legends article list"><span class="phone-screen"><img src="assets/equine-legends.webp" alt="Pony Chaos theme, Equine Legends article list" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption>Meet the legends</figcaption></figure>
+<figure><a class="phone-frame" href="assets/snowman-read-aloud.webp" target="_blank" rel="noopener" aria-label="View full screenshot: Classic theme, Snowman article with Read aloud button"><span class="phone-screen"><img src="assets/snowman-read-aloud.webp" alt="Classic theme, Snowman article with Read aloud button" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption>Read or listen</figcaption></figure>
 </div></div></section>
 <section class="section theme-section"><div class="wrap split">
 <div><h2>Your journal. Your style.</h2><p>Choose the playful personality of Pony Chaos or the timeless feel of Classic, and switch between them whenever you like.</p><p>Same memories, whole new look!</p></div>
 <div class="media-grid">
-<figure><div class="image-placeholder phone">Pony Chaos<br>Screenshot to come</div><figcaption>Pony Chaos</figcaption></figure>
-<figure><div class="image-placeholder phone">Classic<br>Screenshot to come</div><figcaption>Classic</figcaption></figure>
+<figure><a class="phone-frame" href="assets/pony-chaos-tack-room.webp" target="_blank" rel="noopener" aria-label="View full screenshot: My Tack Room in the Pony Chaos theme"><span class="phone-screen"><img src="assets/pony-chaos-tack-room.webp" alt="My Tack Room in the Pony Chaos theme" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption>Pony Chaos</figcaption></figure>
+<figure><a class="phone-frame" href="assets/classic-tack-room.webp" target="_blank" rel="noopener" aria-label="View full screenshot: My Tack Room in the Classic theme"><span class="phone-screen"><img src="assets/classic-tack-room.webp" alt="My Tack Room in the Classic theme" width="720" height="1600" loading="lazy" decoding="async"></span></a><figcaption>Classic</figcaption></figure>
 </div></div></section>
 <div class="launch-wrap"><section id="hoofprints-launch" style="
     background: #F5F0E6;
@@ -136,3 +154,4 @@
 
 </body>
 </html>
+

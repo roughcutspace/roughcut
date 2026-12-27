@@ -217,6 +217,13 @@ html {
 .journal-card-info{display:flex;flex-direction:column;gap:8px;padding:24px}.journal-status{color:#f4dfbc;font-size:12px;text-transform:uppercase;letter-spacing:.11em;font-weight:700}.journal-card-name{font:400 39px/1.1 Georgia,serif}.journal-card-link{font-size:16px;color:#f4e7c5;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:600px){.journal-card-info{padding:20px}.journal-card-name{font-size:33px}.journal-collection{gap:20px}}
 
+
+/* Centre the journal collection and make its launch status easy to see. */
+.hoof .kicker{text-align:center;margin-left:auto;margin-right:auto;max-width:none}
+.journal-collection{display:flex;flex-wrap:wrap;justify-content:center;margin:0 auto}
+.journal-card{flex:0 1 490px;width:100%;text-align:center}
+.journal-card-info{align-items:center}
+.journal-status{font-size:clamp(16px,2vw,20px);line-height:1.4;letter-spacing:.07em}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -264,3 +271,4 @@ html {
 
 </div></div></div></footer>
 </body></html>
+
