@@ -212,11 +212,11 @@ html {
 
 /* Journal collection: a reusable link card for each product. */
 .journal-collection{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:30px;max-width:1050px}
-.journal-card{display:block;max-width:490px;border:1px solid rgba(245,240,230,.35);border-radius:12px;overflow:hidden;text-decoration:none;background:rgba(255,255,255,.035);transition:background .2s,border-color .2s}
-.journal-card:hover{background:rgba(255,255,255,.09);border-color:#F4E7C5}.journal-card:focus-visible{outline:3px solid #F4E7C5;outline-offset:5px}
-.journal-art{display:block;aspect-ratio:16/9;width:100%;object-fit:cover}.journal-art-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px;background:linear-gradient(135deg,#eadfc9,#f5f0e6 60%,#d9c4aa);color:#0c2355}.art-title{font:italic 700 clamp(36px,6vw,60px)/1.08 Georgia,serif;letter-spacing:-.04em}.art-subtitle{font:italic clamp(15px,2vw,19px)/1.35 Georgia,serif;margin-top:9px}
-.journal-card-info{display:flex;flex-direction:column;gap:8px;padding:24px}.journal-status{color:#f4dfbc;font-size:12px;text-transform:uppercase;letter-spacing:.11em;font-weight:700}.journal-card-name{font:400 39px/1.1 Georgia,serif}.journal-card-link{font-size:16px;color:#f4e7c5;text-decoration:underline;text-underline-offset:4px}
-@media(max-width:600px){.journal-card-info{padding:20px}.journal-card-name{font-size:33px}.journal-collection{gap:20px}}
+.journal-card{display:block;max-width:490px;border:0;border-radius:12px;text-decoration:none;background:transparent}
+.journal-card:hover .journal-card-link{text-decoration-thickness:2px}.journal-card:focus-visible{outline:3px solid #F4E7C5;outline-offset:5px}
+.journal-art{display:block;aspect-ratio:16/9;width:100%;object-fit:cover;border-radius:12px;overflow:hidden}.journal-art-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px;background:linear-gradient(135deg,#eadfc9,#f5f0e6 60%,#d9c4aa);color:#0c2355}.art-title{font:italic 700 clamp(36px,6vw,60px)/1.08 Georgia,serif;letter-spacing:-.04em}.art-subtitle{font:italic clamp(15px,2vw,19px)/1.35 Georgia,serif;margin-top:9px}
+.journal-card-info{display:flex;flex-direction:column;gap:12px;padding:22px 0 0}.journal-status{color:#f4dfbc;font-size:12px;text-transform:uppercase;letter-spacing:.11em;font-weight:700}.journal-card-name{font:400 39px/1.1 Georgia,serif}.journal-card-link{font-size:16px;color:#f4e7c5;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){.journal-card-info{padding:20px 0 0}.journal-card-name{font-size:33px}.journal-collection{gap:20px}}
 
 
 /* Centre the journal collection and make its launch status easy to see. */
@@ -260,7 +260,6 @@ html {
         <div class="journal-art journal-art-placeholder" aria-hidden="true"><span class="art-title">Hoofprints</span><span class="art-subtitle">For the pony mad and horse obsessed.</span></div>
         <div class="journal-card-info">
           <span class="journal-status">Available now on Android<span class="coming-soon" style="display:block;font-size:.85em">App Store coming soon</span></span>
-          <span class="journal-card-name">Hoofprints</span>
           <span class="journal-card-link">Explore Hoofprints →</span>
         </div>
       </a>
